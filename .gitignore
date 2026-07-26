@@ -1,0 +1,7 @@
+__pycache__/
+*.py[codz]
+.venv/
+.env
+.env.*
+downloads/
+.ruff_cache/
